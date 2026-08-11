@@ -1,0 +1,22 @@
+{
+  "name": "ml-inventory-dashboard",
+  "version": "1.0.0",
+  "description": "Dashboard de inventario MercadoLibre con predicción de agotamiento",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.14.10",
+    "tsx": "^4.23.12",
+    "typescript": "^5.5.3"
+  }
+}
