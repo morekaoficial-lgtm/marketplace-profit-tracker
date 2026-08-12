@@ -1,6 +1,6 @@
 import { Router } from "express";
-import { analyzer } from "../services/analyzer";
-import { mlClient } from "../services/mlClient";
+import { analyzer } from "../services/analyzer.js";
+import { mlClient } from "../services/mlClient.js";
 
 const router = Router();
 
